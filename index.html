@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agricultural Information Hub for farming guides, crop details, pest control, and expert contact.">
+  <meta name="keywords" content="agriculture, farming guides, crop details, pest control, farmers, agricultural experts">
+  <title>Agricultural Information Hub | Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Agricultural Information Hub",
+    "description": "A resource website for farming guides, crop details, pest control strategies, and expert agricultural contact.",
+    "url": "https://example.com/agri-hub"
+  }
+  </script>
+</head>
+<body class="bg-base-100 text-base-content">
+  <header class="navbar bg-base-100 shadow-sm sticky top-0 z-50">
+    <div class="navbar-start">
+      <a href="index.html" class="btn btn-ghost text-xl text-success">Agri Hub</a>
+    </div>
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1 font-medium">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="guides.html">Farming Guides</a></li>
+        <li><a href="crops.html">Crop Details</a></li>
+        <li><a href="pest-control.html">Pest Control</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="navbar-end lg:hidden">
+      <div class="dropdown dropdown-end">
+        <div tabindex="0" role="button" class="btn btn-ghost">Menu</div>
+        <ul tabindex="0" class="menu dropdown-content bg-base-100 rounded-box z-50 mt-3 w-56 p-2 shadow">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="guides.html">Farming Guides</a></li>
+          <li><a href="crops.html">Crop Details</a></li>
+          <li><a href="pest-control.html">Pest Control</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero min-h-[70vh] hero-pattern text-white">
+      <div class="hero-content text-center">
+        <div class="max-w-3xl">
+          <h1 class="text-4xl md:text-6xl font-bold section-title">Agricultural Information Hub</h1>
+          <p class="py-6 text-lg md:text-xl">A simple learning center for farmers and agriculture enthusiasts. Find useful farming guides, crop information, pest control ideas, and expert contact support.</p>
+          <a href="guides.html" class="btn btn-warning">Explore Guides</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 py-14">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl font-bold section-title">Featured Sections</h2>
+        <p class="mt-3 text-base-content/70">Important information is organized clearly for quick learning.</p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-3">
+        <div class="card bg-base-100 shadow-xl border border-base-200">
+          <div class="card-body">
+            <h3 class="card-title text-success">Farming Guides</h3>
+            <p>Step-by-step tutorials about crop seasons, farming methods, soil care, irrigation, and harvesting.</p>
+            <div class="card-actions justify-end"><a href="guides.html" class="btn btn-success btn-sm">Read More</a></div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-xl border border-base-200">
+          <div class="card-body">
+            <h3 class="card-title text-success">Crop Details</h3>
+            <p>Learn about grains, fruits, vegetables, and cash crops with cultivation methods and uses.</p>
+            <div class="card-actions justify-end"><a href="crops.html" class="btn btn-success btn-sm">View Crops</a></div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-xl border border-base-200">
+          <div class="card-body">
+            <h3 class="card-title text-success">Pest Control</h3>
+            <p>Identify common pests and diseases, then use safe preventive and organic control strategies.</p>
+            <div class="card-actions justify-end"><a href="pest-control.html" class="btn btn-success btn-sm">Learn IPM</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-green-50 py-14">
+      <div class="max-w-6xl mx-auto px-4 grid gap-8 md:grid-cols-2 items-center">
+        <div>
+          <h2 class="text-3xl font-bold section-title">Why this hub is useful</h2>
+          <p class="mt-4 text-base-content/75">The hub brings basic agricultural knowledge into one place. It helps beginners understand good farming practices and gives quick ideas for better crop care.</p>
+          <ul class="mt-5 space-y-2">
+            <li>✓ Beginner-friendly farming information</li>
+            <li>✓ Simple crop categories and profiles</li>
+            <li>✓ Safe pest monitoring and treatment tips</li>
+            <li>✓ Contact form for expert help</li>
+          </ul>
+        </div>
+        <img src="assets/crops.svg" alt="Illustration of crops in a field" class="rounded-2xl shadow-lg">
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer footer-center p-6 bg-base-200 text-base-content">
+    <p>© 2026 Agricultural Information Hub. Student Project.</p>
+  </footer>
+</body>
+</html>

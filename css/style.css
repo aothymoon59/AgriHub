@@ -1,0 +1,14 @@
+/* Minimal custom CSS for small touches only */
+html {
+  scroll-behavior: smooth;
+}
+
+.hero-pattern {
+  background: linear-gradient(rgba(22, 101, 52, 0.82), rgba(22, 101, 52, 0.82)), url('../assets/farm-field.svg');
+  background-size: cover;
+  background-position: center;
+}
+
+.section-title {
+  line-height: 1.2;
+}
